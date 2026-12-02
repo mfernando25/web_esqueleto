@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- METADATOS DEL DOCUMENTO -->
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Catálogo demostrativo de insumos para pizza y masas: harinas, masas preparadas e ingredientes.">
+
+    <meta name="keywords"
+          content="insumos para pizza, harina, masa, mozzarella, salsa de tomate, ingredientes">
+
+    <meta name="author"
+          content="Insumos para Pizza y Masa">
+
+    <title>Insumos para Pizza y Masa</title>
+
+    <!-- CONEXIÓN CON CSS EXTERNO -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ==================================
+         1. ENCABEZADO
+    =================================== -->
+
+    <header id="inicio">
+
+        <h1>Insumos para Pizza y Masa</h1>
+
+        <p>
+            Harinas, masas e ingredientes para preparar pizzas.
+        </p>
+
+        <!-- NAVEGACIÓN -->
+        <nav>
+            <ul>
+                <li><a href="#presentacion">Inicio</a></li>
+                <li><a href="#contenido">Productos</a></li>
+                <li><a href="#informacion">Presentaciones</a></li>
+                <li><a href="#formulario">Solicitar información</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- ==================================
+         2. PRESENTACIÓN
+    =================================== -->
+
+    <section id="presentacion">
+
+        <h2>Insumos para preparar pizzas y masas</h2>
+
+        <p class="aviso">
+            Catálogo demostrativo de harinas, masas preparadas e ingredientes.
+        </p>
+
+        <p>
+            Encuentra en un solo lugar productos utilizados en la elaboración
+            de pizzas, desde las harinas para preparar la masa hasta los
+            ingredientes para complementar cada preparación.
+        </p>
+
+    </section>
+
+
+    <!-- ==================================
+         3. CONTENIDO PRINCIPAL
+    =================================== -->
+
+    <section id="contenido">
+
+        <h2>Productos destacados</h2>
+
+        <!-- PRIMER BLOQUE DE CONTENIDO -->
+        <article>
+
+            <h3>Harinas y premezclas</h3>
+
+            <p>
+                Opciones de harina y premezclas para elaborar masas de pizza.
+                La presentación y disponibilidad de cada producto se consulta
+                al realizar el pedido.
+            </p>
+
+            <a href="#informacion">
+                Ver presentaciones
+            </a>
+
+        </article>
+
+
+        <!-- SEGUNDO BLOQUE DE CONTENIDO -->
+        <article>
+
+            <h3>Masas e ingredientes</h3>
+
+            <p>
+                Masas preparadas y productos complementarios como queso
+                mozzarella, salsa de tomate y otros ingredientes para pizza.
+            </p>
+
+        </article>
+
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+        <aside class="bloque-fondo">
+
+            <h3>¿Buscas un insumo específico?</h3>
+
+            <p>
+                Revisa el catálogo y utiliza el formulario para indicar qué
+                producto te interesa o realizar una consulta.
+            </p>
+
+        </aside>
+
+    </section>
+
+
+    <!-- ==================================
+         4. TABLA DE INFORMACIÓN
+         BLOQUE OPCIONAL
+    =================================== -->
+
+    <section id="informacion">
+
+        <h2>Catálogo y presentaciones</h2>
+
+        <table>
+
+            <caption>Productos de referencia</caption>
+
+            <thead>
+
+                <tr>
+                    <th>Categoría</th>
+                    <th>Producto</th>
+                    <th>Presentación y precio</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td rowspan="2">Harinas y masas</td>
+                    <td>Harina para pizza</td>
+                    <td>Presentación y precio por consultar</td>
+                </tr>
+
+                <tr>
+                    <td>Premezcla o masa preparada</td>
+                    <td>Presentación y precio por consultar</td>
+                </tr>
+
+                <tr>
+                    <td>Ingredientes</td>
+                    <td>Mozzarella y salsa de tomate</td>
+                    <td>Presentación y precio por consultar</td>
+                </tr>
+
+            </tbody>
+
+            <tfoot>
+
+                <tr>
+                    <td colspan="2">Precios y disponibilidad</td>
+                    <td>Consultar</td>
+                </tr>
+
+            </tfoot>
+
+        </table>
+
+    </section>
+
+
+    <!-- ==================================
+         5. IMÁGENES Y MULTIMEDIA
+         BLOQUE OPCIONAL
+    =================================== -->
+
+    <section id="recursos">
+
+        <h2>Galería y recursos</h2>
+
+        <!-- IMAGEN CON DESCRIPCIÓN -->
+        <figure>
+
+            <picture>
+
+                <source media="(min-width: 800px)"
+                        srcset="imagenes/imagen-grande.webp">
+
+                <source media="(min-width: 500px)"
+                        srcset="imagenes/imagen-mediana.jpg">
+
+                <img src="imagenes/imagen-principal.jpg"
+                     alt="Ingredientes y masa para preparar pizza"
+                     class="imagen">
+
+            </picture>
+
+            <figcaption>
+                Ingredientes y masa para la preparación de pizzas.
+            </figcaption>
+
+        </figure>
+
+
+        <!-- IMAGEN COMO ENLACE -->
+        <p>
+            <a href="#contenido">
+                Volver al catálogo de productos
+            </a>
+        </p>
+
+
+        <!-- REPRODUCTOR DE AUDIO -->
+        <h3>Audio de muestra</h3>
+
+        <audio controls>
+
+            <source src="audio/audio.mp3"
+                    type="audio/mpeg">
+
+            <source src="audio/audio.ogg"
+                    type="audio/ogg">
+
+            El navegador no soporta audio.
+
+        </audio>
+
+
+        <!-- SVG -->
+        <h3>Gráficos SVG</h3>
+
+        <svg width="320" height="120">
+
+            <!-- Círculo -->
+            <circle cx="50"
+                    cy="60"
+                    r="40"
+                    fill="red"/>
+
+            <!-- Cuadrado -->
+            <rect x="110"
+                  y="20"
+                  width="80"
+                  height="80"
+                  fill="blue"/>
+
+            <!-- Rombo -->
+            <polygon points="260,20 300,60 260,100 220,60"
+                     fill="purple"/>
+
+        </svg>
+
+    </section>
+
+
+    <!-- ==================================
+         6. FORMULARIO
+         BLOQUE OPCIONAL
+    =================================== -->
+
+    <section id="formulario">
+
+        <h2>Consulta sobre productos</h2>
+
+        <form action="#" method="get"
+              autocomplete="on">
+
+
+            <!-- DATOS PRINCIPALES -->
+            <fieldset>
+
+                <legend>Datos del cliente</legend>
+
+                <label for="nombre">Nombre:</label>
+
+                <input type="text"
+                       id="nombre"
+                       name="nombre"
+                       placeholder="Escribe tu nombre"
+                       required>
+
+
+                <label for="correo">Correo electrónico:</label>
+
+                <input type="email"
+                       id="correo"
+                       name="correo"
+                       placeholder="correo@ejemplo.com"
+                       required>
+
+            </fieldset>
+
+
+            <!-- SELECCIÓN DE OPCIONES -->
+            <fieldset>
+
+                <legend>Producto de interés</legend>
+
+                <label for="categoria">Categoría:</label>
+
+                <select id="categoria" name="categoria">
+
+                    <option value="">Seleccionar categoría</option>
+
+                    <option value="Harinas y premezclas">Harinas y premezclas</option>
+
+                    <option value="Masas preparadas">Masas preparadas</option>
+
+                    <option value="Ingredientes">Ingredientes</option>
+
+                </select>
+
+            </fieldset>
+
+
+            <!-- OPCIONES DE SELECCIÓN -->
+            <fieldset>
+
+                <legend>Modalidad de atención</legend>
+
+                <p>Selecciona una alternativa:</p>
+
+                <input type="radio"
+                       id="recojo"
+                       name="modalidad"
+                       value="recojo">
+
+                <label for="recojo">Consulta por recojo</label>
+
+                <input type="radio"
+                       id="envio"
+                       name="modalidad"
+                       value="envio">
+
+                <label for="envio">Consulta por envío</label>
+
+
+                <p>Otros productos de interés:</p>
+
+                <input type="checkbox"
+                       id="mozzarella"
+                       name="intereses"
+                       value="mozzarella">
+
+                <label for="mozzarella">Queso mozzarella</label>
+
+                <input type="checkbox"
+                       id="salsa"
+                       name="intereses"
+                       value="salsa">
+
+                <label for="salsa">Salsa de tomate</label>
+
+            </fieldset>
+
+
+            <!-- MENSAJE -->
+            <fieldset>
+
+                <legend>Detalle de la consulta</legend>
+
+                <label for="mensaje">
+                    Indica qué producto necesitas o qué deseas consultar:
+                </label>
+
+                <textarea id="mensaje"
+                          name="mensaje"
+                          rows="4"
+                          cols="40"
+                          placeholder="Escribe aquí tu consulta..."
+                          maxlength="300"></textarea>
+
+            </fieldset>
+
+
+            <!-- ENVÍO -->
+            <button type="button" id="btnConsulta">
+                Mostrar consulta
+            </button>
+
+        </form>
+
+        <p id="resultado"></p>
+
+    </section>
+
+
+    <!-- ==================================
+         7. PIE DE PÁGINA
+    =================================== -->
+
+    <footer>
+
+        <p>
+            Insumos para Pizza y Masa
+        </p>
+
+        <p>
+            Catálogo demostrativo de harinas, masas e ingredientes.
+        </p>
+
+        <a href="#inicio">Volver al inicio</a>
+
+    </footer>
+
+
+    <!-- ==================================
+         8. JAVASCRIPT: MANEJO DEL DOM
+         Contenidos trabajados en la Semana 09
+    =================================== -->
+
+    <script type="text/javascript">
+
+        const boton = document.querySelector("#btnConsulta");
+
+        boton.addEventListener("click", () => {
+
+            const nombre = document.querySelector("#nombre").value;
+            const correo = document.querySelector("#correo").value;
+            const categoria = document.querySelector("#categoria").value;
+            const resultado = document.querySelector("#resultado");
+
+            if (nombre === "" || correo === "" || categoria === "") {
+
+                alert("Completa el nombre, el correo y la categoría del producto.");
+                resultado.textContent = "Faltan datos para preparar la consulta.";
+
+            } else {
+
+                resultado.textContent = "Consulta preparada para " + nombre +
+                    ". Producto de interés: " + categoria + ".";
+
+                alert("Se muestra una vista previa. No se ha enviado información.");
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
